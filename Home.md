@@ -7,3 +7,7 @@ Welcome to the the-colossal-saas-list wiki!
 * Debates happen in issues only. Keep them clean.
 
 Exceptions for bulk inserts or deletes should be discussed further in an issue specifically about the change.
+
+## Reviewer Guidelines:
+
+* Add the `lgtm` tag upon completion of a successful review.
